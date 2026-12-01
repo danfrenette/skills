@@ -16,7 +16,3 @@ regression in supported behavior.
 
 When removing an assertion that catches a real regression, report the surviving or replacement
 assertion. When practical, confirm it fails against that regression in an isolated copy.
-
-Inspired by [Caldo AI's prune-tests skill][prune-tests].
-
-[prune-tests]: https://github.com/caldoai/skills/blob/main/skills/prune-tests/SKILL.md
