@@ -9,7 +9,3 @@ error contract.
 If the cleanup surfaces a speculative race or security edge case, explain the specific failure,
 its likelihood given the evidence, and the cost of addressing it. Get the user's agreement before
 expanding scope to add protection for that case.
-
-Inspired by [Dave Kiss on OpenCode's rule for speculative hardening][dave-kiss].
-
-[dave-kiss]: https://x.com/davekiss/status/2113363042247512161

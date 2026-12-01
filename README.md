@@ -37,6 +37,8 @@ Invoke `anaphor`, `deslop`, `ticket-writer`, `today`, and `yesterday` by name. T
 and the [Codex invocation policy](https://learn.chatgpt.com/docs/build-skills). Scheduled work and
 Anaphor's standalone skills remain discoverable so their callers can load them.
 
+See [Skill credits](ATTRIBUTION.md) for the published skills that informed this catalog.
+
 ## Anaphor
 
 Anaphor is a software-delivery workflow for agents. Give it an accepted product spec and a working
