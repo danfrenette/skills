@@ -18,6 +18,9 @@ The installer lets you choose which skills to install and select a target agent.
 
 - **`commit-writer`:** Generates conventional git commit messages from staged or unstaged changes.
 
+- **[`deslop`](deslop/SKILL.md):** Prunes redundant tests, misleading comments, premature
+  abstractions, and unnecessary defensive code while preserving behavior.
+
 - **`periodic-work`:** Runs daily, weekly, or monthly project instructions from an editable
   registry, with one subagent per project.
 
@@ -29,7 +32,7 @@ The installer lets you choose which skills to install and select a target agent.
 
 Every skill lives at `<skill-name>/SKILL.md`, including the five Anaphor skills.
 
-Invoke `anaphor`, `ticket-writer`, `today`, and `yesterday` by name. These workflows use
+Invoke `anaphor`, `deslop`, `ticket-writer`, `today`, and `yesterday` by name. These workflows use
 [explicit-invocation frontmatter](https://code.claude.com/docs/en/skills#control-who-invokes-a-skill)
 and the [Codex invocation policy](https://learn.chatgpt.com/docs/build-skills). Scheduled work and
 Anaphor's standalone skills remain discoverable so their callers can load them.
