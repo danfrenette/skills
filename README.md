@@ -16,6 +16,8 @@ The installer lets you choose which skills to install and select a target agent.
 
 ## Skills
 
+- **[`bro`](bro/SKILL.md):** Restates the assistant's last reply in plain, concise English.
+
 - **`commit-writer`:** Generates conventional git commit messages from staged or unstaged changes.
 
 - **[`deslop`](deslop/SKILL.md):** Prunes redundant tests, misleading comments, premature
@@ -32,10 +34,12 @@ The installer lets you choose which skills to install and select a target agent.
 
 Every skill lives at `<skill-name>/SKILL.md`, including the five Anaphor skills.
 
-Invoke `anaphor`, `deslop`, `ticket-writer`, `today`, and `yesterday` by name. These workflows use
-[explicit-invocation frontmatter](https://code.claude.com/docs/en/skills#control-who-invokes-a-skill)
-and the [Codex invocation policy](https://learn.chatgpt.com/docs/build-skills). Scheduled work and
+Invoke `anaphor`, `bro`, `deslop`, `ticket-writer`, `today`, and `yesterday` by name.
+These workflows use [explicit-invocation frontmatter][explicit-invocation] and the
+[Codex invocation policy](https://learn.chatgpt.com/docs/build-skills). Scheduled work and
 Anaphor's standalone skills remain discoverable so their callers can load them.
+
+[explicit-invocation]: https://code.claude.com/docs/en/skills#control-who-invokes-a-skill
 
 See [Skill credits](ATTRIBUTION.md) for the published skills that informed this catalog.
 
